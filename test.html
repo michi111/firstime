@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AI木曜会 - 未来をつくるコミュニティ。学び・つながり・実践の場。" />
+  <title>AI木曜会 | 未来をつくるコミュニティ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise-bg" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#home">AI木曜会</a>
+      <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">私たちについて</a></li>
+        <li><a href="#features">特徴</a></li>
+        <li><a href="#events">イベント</a></li>
+        <li><a class="cta" href="#join">参加する</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" role="banner">
+      <div class="hero-content">
+        <h1><span class="accent">未来</span>を共にデザインする</h1>
+        <p>AI木曜会は、最新のAIを学び、つながり、プロジェクトで実践するクリエイティブなコミュニティです。</p>
+        <div class="hero-actions">
+          <a href="#join" class="btn primary">今すぐ参加</a>
+          <a href="#about" class="btn ghost">もっと知る</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>学び・交流・実践のエコシステム</h2>
+        <p>毎週木曜に集まり、ハンズオン、読書会、ミニLT、コラボ制作などを通じて、アイデアを形にしていきます。初心者からプロまで歓迎。</p>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container cards">
+        <article class="card">
+          <h3>最新トピック</h3>
+          <p>生成AI、エージェント、MLOpsなど、最前線の知見をキャッチアップ。</p>
+        </article>
+        <article class="card">
+          <h3>実践プロジェクト</h3>
+          <p>小さく作って学ぶ。作品づくりや共同開発でスキルを磨く。</p>
+        </article>
+        <article class="card">
+          <h3>オープンなつながり</h3>
+          <p>多様なバックグラウンドの仲間と出会い、視野を広げる。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="events" class="section events">
+      <div class="container">
+        <h2>次回イベント</h2>
+        <ul class="timeline">
+          <li>
+            <div class="time">9/26 (Thu)</div>
+            <div class="desc">ハンズオン: LLMエージェント入門</div>
+          </li>
+          <li>
+            <div class="time">10/03 (Thu)</div>
+            <div class="desc">読書会: Prompt Engineering 実践</div>
+          </li>
+          <li>
+            <div class="time">10/10 (Thu)</div>
+            <div class="desc">LT大会: 最近の学び共有</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="join" class="section cta-section">
+      <div class="container cta-box">
+        <h2>いっしょに、つくろう。</h2>
+        <p>気軽に見学OK。まずはコミュニティに参加してみましょう。</p>
+        <a href="#" class="btn primary large">参加申し込み</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> AI木曜会</div>
+      <div class="socials" aria-label="ソーシャルリンク">
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  // 年号を自動更新
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // モバイルナビ
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.querySelector('.nav-links');
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  </script>
+</body>
+</html>
